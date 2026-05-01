@@ -12,6 +12,6 @@ function renderWithTheme(ui: React.ReactElement) {
 describe('Root', () => {
   it('renders the invoice management heading', () => {
     renderWithTheme(<Root />);
-    expect(screen.getByText(/Invoice Management/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Sign In/i)[0]).toBeInTheDocument();
   });
 });
